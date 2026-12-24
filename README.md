@@ -28,10 +28,10 @@ cfg := &zc.Config{
 }
 
 if err := cfg.Validate(); err != nil { // pure Go
-	log.Fatal(err)
+    log.Fatal(err)
 }
 if err := cfg.Check(ctx, nil); err != nil { // zebra-rs --check-config
-	log.Fatal(err)
+   log.Fatal(err)
 }
 doc, _ := cfg.ToYAML() // or ToJSON; FromYAML / FromJSON read them back
 ```

@@ -16,13 +16,6 @@ import (
 // document carries a configured one as `name: null`.
 type Empty bool
 
-// Ptr returns a pointer to v, for the number and boolean leaves:
-//
-//	Metric: zebraconfig.Ptr[uint32](10)
-//
-//go:fix inline
-func Ptr[T any](v T) *T { return new(v) }
-
 // ToYAML renders c as the YAML document zebra-rs reads with
 // --config-file, in schema order.
 func (c *Config) ToYAML() ([]byte, error) {

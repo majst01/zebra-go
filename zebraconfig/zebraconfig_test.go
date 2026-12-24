@@ -89,7 +89,7 @@ func isisSrmplsS() *Config {
 						IfName: "lo",
 						IPv4: &RouterISISInterfaceIPv4{
 							Enabled:   new(true),
-							PrefixSID: &RouterISISInterfaceIPv4PrefixSID{Index: Ptr[uint32](100)},
+							PrefixSID: &RouterISISInterfaceIPv4PrefixSID{Index: new(uint32(100))},
 						},
 					},
 					isisIf("s-n1", 1),
@@ -182,10 +182,10 @@ func TestValidate(t *testing.T) {
 		{
 			"choice",
 			&Config{Router: &Router{BGP: &RouterBGP{
-				Global: &RouterBGPGlobal{AS: Ptr[uint32](65001)},
+				Global: &RouterBGPGlobal{AS: new(uint32(65001))},
 				Neighbor: []RouterBGPNeighbor{{
 					RemoteAddress: netip.MustParseAddr("10.0.0.2"),
-					AllowasIn:     &RouterBGPNeighborAllowasIn{Count: Ptr[uint8](2), Origin: true},
+					AllowasIn:     &RouterBGPNeighborAllowasIn{Count: new(uint8(2)), Origin: true},
 				}},
 			}}},
 			"choice mode: cases count (count) and origin (origin) exclude each other",
@@ -208,12 +208,12 @@ func TestValidate(t *testing.T) {
 }
 
 func TestRange(t *testing.T) {
-	cfg := &Config{Router: &Router{ISIS: &RouterISIS{LSPMTU: Ptr[uint16](100)}}}
+	cfg := &Config{Router: &Router{ISIS: &RouterISIS{LSPMTU: new(uint16(100))}}}
 	got := validationMessages(t, cfg)
 	if !strings.Contains(got, `router.isis.lsp-mtu: "100": not in 400..9490`) {
 		t.Fatalf("lsp-mtu 100 not refused by its range: %q", got)
 	}
-	cfg.Router.ISIS.LSPMTU = Ptr[uint16](1500)
+	cfg.Router.ISIS.LSPMTU = new(uint16(1500))
 	if got := validationMessages(t, cfg); got != "" {
 		t.Fatalf("lsp-mtu 1500 refused: %s", got)
 	}
@@ -248,7 +248,7 @@ func TestDecodeErrors(t *testing.T) {
 
 func TestEmptyAndPresence(t *testing.T) {
 	cfg := &Config{Router: &Router{BGP: &RouterBGP{
-		Global: &RouterBGPGlobal{AS: Ptr[uint32](65001)},
+		Global: &RouterBGPGlobal{AS: new(uint32(65001))},
 		Neighbor: []RouterBGPNeighbor{{
 			RemoteAddress: netip.MustParseAddr("10.0.0.2"),
 			AllowasIn:     &RouterBGPNeighborAllowasIn{Origin: true},
