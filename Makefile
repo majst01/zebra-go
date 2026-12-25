@@ -1,6 +1,6 @@
 # zebra-rs checkout and binary the schema is taken from.
 ZEBRA_RS_DIR ?= ../zebra-rs
-ZEBRA_RS     ?= $(ZEBRA_RS_DIR)/target/debug/zebra-rs
+ZEBRA_RS     ?= $(ZEBRA_RS_DIR)/target/release/zebra-rs
 ZEBRA_YANG   ?= $(ZEBRA_RS_DIR)/zebra-rs/yang
 # --feature flags the schema is dumped with, e.g. FEATURES="insomnia".
 FEATURES     ?=

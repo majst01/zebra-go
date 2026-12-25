@@ -147,7 +147,7 @@ func TestValidate(t *testing.T) {
 		{
 			"pattern",
 			&Config{Router: &Router{ISIS: &RouterISIS{NET: "49.0000"}}},
-			`router.isis.net: "49.0000": does not match`,
+			`router.isis.net: "49.0000": not an NSAP address`,
 		},
 		{
 			"enumeration",

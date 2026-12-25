@@ -374,14 +374,12 @@
                   "typedef": "inet:ip-address",
                   "union": [
                     {
-                      "kind": "string",
-                      "typedef": "inet:ipv4-address",
-                      "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])(%[\\p{N}\\p{L}]+)?"
+                      "kind": "ipv4-address",
+                      "typedef": "inet:ipv4-address"
                     },
                     {
-                      "kind": "string",
-                      "typedef": "inet:ipv6-address",
-                      "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(%.+)?"
+                      "kind": "ipv6-address",
+                      "typedef": "inet:ipv6-address"
                     }
                   ]
                 }
@@ -500,9 +498,8 @@
               "ext:help": "Global router identifier"
             },
             "type": {
-              "kind": "string",
-              "typedef": "inet:ipv4-address",
-              "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])(%[\\p{N}\\p{L}]+)?"
+              "kind": "ipv4-address",
+              "typedef": "inet:ipv4-address"
             }
           },
           {
@@ -1110,9 +1107,8 @@
                       "ext:help": "BGP router identifier (32-bit, dotted-quad)"
                     },
                     "type": {
-                      "kind": "string",
-                      "typedef": "inet:ipv4-address",
-                      "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])(%[\\p{N}\\p{L}]+)?"
+                      "kind": "ipv4-address",
+                      "typedef": "inet:ipv4-address"
                     }
                   }
                 ]
@@ -1248,14 +1244,12 @@
                           "kind": "union",
                           "union": [
                             {
-                              "kind": "string",
-                              "typedef": "inet:ipv4-prefix",
-                              "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])/(([0-9])|([1-2][0-9])|(3[0-2]))"
+                              "kind": "ipv4-prefix",
+                              "typedef": "inet:ipv4-prefix"
                             },
                             {
-                              "kind": "string",
-                              "typedef": "inet:ipv6-prefix",
-                              "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(/.+)"
+                              "kind": "ipv6-prefix",
+                              "typedef": "inet:ipv6-prefix"
                             }
                           ]
                         }
@@ -1413,14 +1407,12 @@
                           "typedef": "inet:ip-address",
                           "union": [
                             {
-                              "kind": "string",
-                              "typedef": "inet:ipv4-address",
-                              "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])(%[\\p{N}\\p{L}]+)?"
+                              "kind": "ipv4-address",
+                              "typedef": "inet:ipv4-address"
                             },
                             {
-                              "kind": "string",
-                              "typedef": "inet:ipv6-address",
-                              "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(%.+)?"
+                              "kind": "ipv6-address",
+                              "typedef": "inet:ipv6-address"
                             }
                           ]
                         }
@@ -1522,14 +1514,12 @@
                       "typedef": "inet:ip-address",
                       "union": [
                         {
-                          "kind": "string",
-                          "typedef": "inet:ipv4-address",
-                          "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])(%[\\p{N}\\p{L}]+)?"
+                          "kind": "ipv4-address",
+                          "typedef": "inet:ipv4-address"
                         },
                         {
-                          "kind": "string",
-                          "typedef": "inet:ipv6-address",
-                          "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(%.+)?"
+                          "kind": "ipv6-address",
+                          "typedef": "inet:ipv6-address"
                         }
                       ]
                     }
@@ -2444,14 +2434,12 @@
                           "kind": "union",
                           "union": [
                             {
-                              "kind": "string",
-                              "typedef": "inet:ipv4-address",
-                              "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])(%[\\p{N}\\p{L}]+)?"
+                              "kind": "ipv4-address",
+                              "typedef": "inet:ipv4-address"
                             },
                             {
-                              "kind": "string",
-                              "typedef": "inet:ipv6-address",
-                              "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(%.+)?"
+                              "kind": "ipv6-address",
+                              "typedef": "inet:ipv6-address"
                             },
                             {
                               "kind": "string",
@@ -2834,9 +2822,8 @@
                       "ext:help": "Local BGP identifier (router-id) for this session"
                     },
                     "type": {
-                      "kind": "string",
-                      "typedef": "inet:ipv4-address",
-                      "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])(%[\\p{N}\\p{L}]+)?"
+                      "kind": "ipv4-address",
+                      "typedef": "inet:ipv4-address"
                     }
                   },
                   {
@@ -2847,14 +2834,12 @@
                       "typedef": "inet:ip-address",
                       "union": [
                         {
-                          "kind": "string",
-                          "typedef": "inet:ipv4-address",
-                          "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])(%[\\p{N}\\p{L}]+)?"
+                          "kind": "ipv4-address",
+                          "typedef": "inet:ipv4-address"
                         },
                         {
-                          "kind": "string",
-                          "typedef": "inet:ipv6-address",
-                          "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(%.+)?"
+                          "kind": "ipv6-address",
+                          "typedef": "inet:ipv6-address"
                         }
                       ]
                     }
@@ -3153,6 +3138,7 @@
                     "keys": [
                       "as-number"
                     ],
+                    "max_elements": 1,
                     "help": "Present a different AS number to this neighbor",
                     "extensions": {
                       "ext:help": "Present a different AS number to this neighbor"
@@ -3222,6 +3208,7 @@
                     "keys": [
                       "role"
                     ],
+                    "max_elements": 1,
                     "help": "RFC 9234 BGP Role toward this neighbor (route-leak prevention)",
                     "extensions": {
                       "ext:help": "RFC 9234 BGP Role toward this neighbor (route-leak prevention)"
@@ -3731,14 +3718,12 @@
                       "kind": "union",
                       "union": [
                         {
-                          "kind": "string",
-                          "typedef": "inet:ipv4-address",
-                          "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])(%[\\p{N}\\p{L}]+)?"
+                          "kind": "ipv4-address",
+                          "typedef": "inet:ipv4-address"
                         },
                         {
-                          "kind": "string",
-                          "typedef": "inet:ipv6-address",
-                          "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(%.+)?"
+                          "kind": "ipv6-address",
+                          "typedef": "inet:ipv6-address"
                         },
                         {
                           "kind": "string",
@@ -3976,14 +3961,12 @@
                           "typedef": "inet:ip-address",
                           "union": [
                             {
-                              "kind": "string",
-                              "typedef": "inet:ipv4-address",
-                              "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])(%[\\p{N}\\p{L}]+)?"
+                              "kind": "ipv4-address",
+                              "typedef": "inet:ipv4-address"
                             },
                             {
-                              "kind": "string",
-                              "typedef": "inet:ipv6-address",
-                              "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(%.+)?"
+                              "kind": "ipv6-address",
+                              "typedef": "inet:ipv6-address"
                             }
                           ]
                         }
@@ -4017,14 +4000,12 @@
                           "typedef": "inet:ip-address",
                           "union": [
                             {
-                              "kind": "string",
-                              "typedef": "inet:ipv4-address",
-                              "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])(%[\\p{N}\\p{L}]+)?"
+                              "kind": "ipv4-address",
+                              "typedef": "inet:ipv4-address"
                             },
                             {
-                              "kind": "string",
-                              "typedef": "inet:ipv6-address",
-                              "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(%.+)?"
+                              "kind": "ipv6-address",
+                              "typedef": "inet:ipv6-address"
                             }
                           ]
                         }
@@ -4259,14 +4240,12 @@
                           "typedef": "inet:ip-prefix",
                           "union": [
                             {
-                              "kind": "string",
-                              "typedef": "inet:ipv4-prefix",
-                              "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])/(([0-9])|([1-2][0-9])|(3[0-2]))"
+                              "kind": "ipv4-prefix",
+                              "typedef": "inet:ipv4-prefix"
                             },
                             {
-                              "kind": "string",
-                              "typedef": "inet:ipv6-prefix",
-                              "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(/.+)"
+                              "kind": "ipv6-prefix",
+                              "typedef": "inet:ipv6-prefix"
                             }
                           ]
                         }
@@ -4538,14 +4517,12 @@
                           "typedef": "inet:ip-address",
                           "union": [
                             {
-                              "kind": "string",
-                              "typedef": "inet:ipv4-address",
-                              "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])(%[\\p{N}\\p{L}]+)?"
+                              "kind": "ipv4-address",
+                              "typedef": "inet:ipv4-address"
                             },
                             {
-                              "kind": "string",
-                              "typedef": "inet:ipv6-address",
-                              "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(%.+)?"
+                              "kind": "ipv6-address",
+                              "typedef": "inet:ipv6-address"
                             }
                           ]
                         }
@@ -4562,14 +4539,12 @@
                           "typedef": "inet:ip-address",
                           "union": [
                             {
-                              "kind": "string",
-                              "typedef": "inet:ipv4-address",
-                              "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])(%[\\p{N}\\p{L}]+)?"
+                              "kind": "ipv4-address",
+                              "typedef": "inet:ipv4-address"
                             },
                             {
-                              "kind": "string",
-                              "typedef": "inet:ipv6-address",
-                              "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(%.+)?"
+                              "kind": "ipv6-address",
+                              "typedef": "inet:ipv6-address"
                             }
                           ]
                         }
@@ -4634,9 +4609,8 @@
                       "ext:help": "Controller IPv6 next hop (ST routes)"
                     },
                     "type": {
-                      "kind": "string",
-                      "typedef": "inet:ipv6-address",
-                      "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(%.+)?"
+                      "kind": "ipv6-address",
+                      "typedef": "inet:ipv6-address"
                     }
                   },
                   {
@@ -4651,14 +4625,12 @@
                       "typedef": "inet:ip-address",
                       "union": [
                         {
-                          "kind": "string",
-                          "typedef": "inet:ipv4-address",
-                          "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])(%[\\p{N}\\p{L}]+)?"
+                          "kind": "ipv4-address",
+                          "typedef": "inet:ipv4-address"
                         },
                         {
-                          "kind": "string",
-                          "typedef": "inet:ipv6-address",
-                          "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(%.+)?"
+                          "kind": "ipv6-address",
+                          "typedef": "inet:ipv6-address"
                         }
                       ]
                     }
@@ -4740,14 +4712,12 @@
                       "kind": "union",
                       "union": [
                         {
-                          "kind": "string",
-                          "typedef": "inet:ipv4-address",
-                          "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])(%[\\p{N}\\p{L}]+)?"
+                          "kind": "ipv4-address",
+                          "typedef": "inet:ipv4-address"
                         },
                         {
-                          "kind": "string",
-                          "typedef": "inet:ipv6-address",
-                          "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(%.+)?"
+                          "kind": "ipv6-address",
+                          "typedef": "inet:ipv6-address"
                         },
                         {
                           "kind": "string",
@@ -4922,6 +4892,7 @@
                     "keys": [
                       "role"
                     ],
+                    "max_elements": 1,
                     "help": "RFC 9234 BGP Role toward this neighbor (route-leak prevention)",
                     "extensions": {
                       "ext:help": "RFC 9234 BGP Role toward this neighbor (route-leak prevention)"
@@ -5592,14 +5563,12 @@
                           "typedef": "inet:ip-address",
                           "union": [
                             {
-                              "kind": "string",
-                              "typedef": "inet:ipv4-address",
-                              "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])(%[\\p{N}\\p{L}]+)?"
+                              "kind": "ipv4-address",
+                              "typedef": "inet:ipv4-address"
                             },
                             {
-                              "kind": "string",
-                              "typedef": "inet:ipv6-address",
-                              "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(%.+)?"
+                              "kind": "ipv6-address",
+                              "typedef": "inet:ipv6-address"
                             }
                           ]
                         }
@@ -5634,9 +5603,8 @@
                           "ext:help": "SRv6 Binding SID"
                         },
                         "type": {
-                          "kind": "string",
-                          "typedef": "inet:ipv6-address",
-                          "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(%.+)?"
+                          "kind": "ipv6-address",
+                          "typedef": "inet:ipv6-address"
                         }
                       },
                       {
@@ -5647,9 +5615,8 @@
                           "ext:help": "IPv4-address-format Route Target identifying the\n                    intended headend(s); when absent, NO_ADVERTISE is\n                    attached instead (RFC 9830 \n§\n4.1)"
                         },
                         "type": {
-                          "kind": "string",
-                          "typedef": "inet:ipv4-address",
-                          "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])(%[\\p{N}\\p{L}]+)?"
+                          "kind": "ipv4-address",
+                          "typedef": "inet:ipv4-address"
                         }
                       },
                       {
@@ -5693,9 +5660,8 @@
                               "ext:help": "SRv6 SID (Segment Type B)"
                             },
                             "type": {
-                              "kind": "string",
-                              "typedef": "inet:ipv6-address",
-                              "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(%.+)?"
+                              "kind": "ipv6-address",
+                              "typedef": "inet:ipv6-address"
                             }
                           }
                         ]
@@ -6546,14 +6512,12 @@
                           "typedef": "inet:ip-address",
                           "union": [
                             {
-                              "kind": "string",
-                              "typedef": "inet:ipv4-address",
-                              "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])(%[\\p{N}\\p{L}]+)?"
+                              "kind": "ipv4-address",
+                              "typedef": "inet:ipv4-address"
                             },
                             {
-                              "kind": "string",
-                              "typedef": "inet:ipv6-address",
-                              "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(%.+)?"
+                              "kind": "ipv6-address",
+                              "typedef": "inet:ipv6-address"
                             }
                           ]
                         }
@@ -6605,14 +6569,12 @@
                           "kind": "union",
                           "union": [
                             {
-                              "kind": "string",
-                              "typedef": "inet:ipv4-address",
-                              "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])(%[\\p{N}\\p{L}]+)?"
+                              "kind": "ipv4-address",
+                              "typedef": "inet:ipv4-address"
                             },
                             {
-                              "kind": "string",
-                              "typedef": "inet:ipv6-address",
-                              "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(%.+)?"
+                              "kind": "ipv6-address",
+                              "typedef": "inet:ipv6-address"
                             },
                             {
                               "kind": "string",
@@ -6678,6 +6640,7 @@
                         "keys": [
                           "role"
                         ],
+                        "max_elements": 1,
                         "help": "RFC 9234 BGP Role toward this CE (route-leak prevention)",
                         "extensions": {
                           "ext:help": "RFC 9234 BGP Role toward this CE (route-leak prevention)"
@@ -7032,9 +6995,8 @@
                                   "ext:help": "IPv4 network prefix"
                                 },
                                 "type": {
-                                  "kind": "string",
-                                  "typedef": "inet:ipv4-prefix",
-                                  "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])/(([0-9])|([1-2][0-9])|(3[0-2]))"
+                                  "kind": "ipv4-prefix",
+                                  "typedef": "inet:ipv4-prefix"
                                 }
                               }
                             ]
@@ -7133,9 +7095,8 @@
                                   "ext:help": "IPv6 network prefix"
                                 },
                                 "type": {
-                                  "kind": "string",
-                                  "typedef": "inet:ipv6-prefix",
-                                  "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(/.+)"
+                                  "kind": "ipv6-prefix",
+                                  "typedef": "inet:ipv6-prefix"
                                 }
                               }
                             ]
@@ -7216,14 +7177,12 @@
                                   "typedef": "inet:ip-prefix",
                                   "union": [
                                     {
-                                      "kind": "string",
-                                      "typedef": "inet:ipv4-prefix",
-                                      "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])/(([0-9])|([1-2][0-9])|(3[0-2]))"
+                                      "kind": "ipv4-prefix",
+                                      "typedef": "inet:ipv4-prefix"
                                     },
                                     {
-                                      "kind": "string",
-                                      "typedef": "inet:ipv6-prefix",
-                                      "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(/.+)"
+                                      "kind": "ipv6-prefix",
+                                      "typedef": "inet:ipv6-prefix"
                                     }
                                   ]
                                 }
@@ -7386,9 +7345,8 @@
                           "ext:help": "Router-MAC advertised in EVPN Type-5 (VXLAN IRB)"
                         },
                         "type": {
-                          "kind": "string",
-                          "typedef": "yang:mac-address",
-                          "pattern": "[0-9a-fA-F]{2}(:[0-9a-fA-F]{2}){5}"
+                          "kind": "mac-address",
+                          "typedef": "yang:mac-address"
                         }
                       }
                     ]
@@ -7426,9 +7384,8 @@
                       "ext:help": "Per-VRF BGP router-id (overrides global)"
                     },
                     "type": {
-                      "kind": "string",
-                      "typedef": "inet:ipv4-address",
-                      "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])(%[\\p{N}\\p{L}]+)?"
+                      "kind": "ipv4-address",
+                      "typedef": "inet:ipv4-address"
                     }
                   },
                   {
@@ -8253,9 +8210,8 @@
                   "ext:help": "OSPF router identifier"
                 },
                 "type": {
-                  "kind": "string",
-                  "typedef": "inet:ipv4-address",
-                  "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])(%[\\p{N}\\p{L}]+)?"
+                  "kind": "ipv4-address",
+                  "typedef": "inet:ipv4-address"
                 }
               },
               {
@@ -8369,9 +8325,8 @@
                           "kind": "uint32"
                         },
                         {
-                          "kind": "string",
-                          "typedef": "inet:ipv4-address",
-                          "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])(%[\\p{N}\\p{L}]+)?"
+                          "kind": "ipv4-address",
+                          "typedef": "inet:ipv4-address"
                         }
                       ]
                     }
@@ -8460,9 +8415,8 @@
                           "ext:help": "Aggregate prefix (A.B.C.D/len)"
                         },
                         "type": {
-                          "kind": "string",
-                          "typedef": "inet:ipv4-prefix",
-                          "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])/(([0-9])|([1-2][0-9])|(3[0-2]))"
+                          "kind": "ipv4-prefix",
+                          "typedef": "inet:ipv4-prefix"
                         }
                       },
                       {
@@ -8514,9 +8468,8 @@
                           "ext:help": "Remote ABR router-id of the virtual link"
                         },
                         "type": {
-                          "kind": "string",
-                          "typedef": "inet:ipv4-address",
-                          "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])(%[\\p{N}\\p{L}]+)?"
+                          "kind": "ipv4-address",
+                          "typedef": "inet:ipv4-address"
                         }
                       },
                       {
@@ -9839,9 +9792,8 @@
                       "ext:help": "OSPF router identifier for this VRF"
                     },
                     "type": {
-                      "kind": "string",
-                      "typedef": "inet:ipv4-address",
-                      "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])(%[\\p{N}\\p{L}]+)?"
+                      "kind": "ipv4-address",
+                      "typedef": "inet:ipv4-address"
                     }
                   },
                   {
@@ -9921,9 +9873,8 @@
                               "kind": "uint32"
                             },
                             {
-                              "kind": "string",
-                              "typedef": "inet:ipv4-address",
-                              "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])(%[\\p{N}\\p{L}]+)?"
+                              "kind": "ipv4-address",
+                              "typedef": "inet:ipv4-address"
                             }
                           ]
                         }
@@ -11205,9 +11156,8 @@
                   "ext:help": "OSPFv3 router identifier"
                 },
                 "type": {
-                  "kind": "string",
-                  "typedef": "inet:ipv4-address",
-                  "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])(%[\\p{N}\\p{L}]+)?"
+                  "kind": "ipv4-address",
+                  "typedef": "inet:ipv4-address"
                 }
               },
               {
@@ -11321,9 +11271,8 @@
                           "kind": "uint32"
                         },
                         {
-                          "kind": "string",
-                          "typedef": "inet:ipv4-address",
-                          "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])(%[\\p{N}\\p{L}]+)?"
+                          "kind": "ipv4-address",
+                          "typedef": "inet:ipv4-address"
                         }
                       ]
                     }
@@ -11412,9 +11361,8 @@
                           "ext:help": "IPv6 prefix to summarize"
                         },
                         "type": {
-                          "kind": "string",
-                          "typedef": "inet:ipv6-prefix",
-                          "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(/.+)"
+                          "kind": "ipv6-prefix",
+                          "typedef": "inet:ipv6-prefix"
                         }
                       },
                       {
@@ -12523,9 +12471,8 @@
                       "ext:help": "OSPFv3 router identifier for this VRF"
                     },
                     "type": {
-                      "kind": "string",
-                      "typedef": "inet:ipv4-address",
-                      "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])(%[\\p{N}\\p{L}]+)?"
+                      "kind": "ipv4-address",
+                      "typedef": "inet:ipv4-address"
                     }
                   },
                   {
@@ -12553,9 +12500,8 @@
                               "kind": "uint32"
                             },
                             {
-                              "kind": "string",
-                              "typedef": "inet:ipv4-address",
-                              "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])(%[\\p{N}\\p{L}]+)?"
+                              "kind": "ipv4-address",
+                              "typedef": "inet:ipv4-address"
                             }
                           ]
                         }
@@ -13233,9 +13179,8 @@
                           "ext:help": "Anycast IPv4 prefix for the Area SID"
                         },
                         "type": {
-                          "kind": "string",
-                          "typedef": "inet:ipv4-prefix",
-                          "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])/(([0-9])|([1-2][0-9])|(3[0-2]))"
+                          "kind": "ipv4-prefix",
+                          "typedef": "inet:ipv4-prefix"
                         }
                       },
                       {
@@ -13561,14 +13506,12 @@
                           "typedef": "inet:ip-prefix",
                           "union": [
                             {
-                              "kind": "string",
-                              "typedef": "inet:ipv4-prefix",
-                              "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])/(([0-9])|([1-2][0-9])|(3[0-2]))"
+                              "kind": "ipv4-prefix",
+                              "typedef": "inet:ipv4-prefix"
                             },
                             {
-                              "kind": "string",
-                              "typedef": "inet:ipv6-prefix",
-                              "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(/.+)"
+                              "kind": "ipv6-prefix",
+                              "typedef": "inet:ipv6-prefix"
                             }
                           ]
                         }
@@ -13581,9 +13524,8 @@
                           "ext:help": "Mirror SID (End.M) to advertise"
                         },
                         "type": {
-                          "kind": "string",
-                          "typedef": "inet:ipv6-address",
-                          "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(%.+)?"
+                          "kind": "ipv6-address",
+                          "typedef": "inet:ipv6-address"
                         }
                       },
                       {
@@ -13980,9 +13922,8 @@
                   "ext:sort": "1"
                 },
                 "type": {
-                  "kind": "string",
-                  "typedef": "isis:net",
-                  "pattern": "[a-fA-F0-9]{2}(\\.[a-fA-F0-9]{4}){3,9}\\.[a-fA-F0-9]{2}"
+                  "kind": "nsap-address",
+                  "typedef": "isis:net"
                 }
               },
               {
@@ -14041,9 +13982,8 @@
                   "ext:help": "Traffic-engineering stable Router ID"
                 },
                 "type": {
-                  "kind": "string",
-                  "typedef": "inet:ipv4-address",
-                  "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])(%[\\p{N}\\p{L}]+)?"
+                  "kind": "ipv4-address",
+                  "typedef": "inet:ipv4-address"
                 }
               },
               {
@@ -14740,14 +14680,12 @@
                           "typedef": "inet:ip-prefix",
                           "union": [
                             {
-                              "kind": "string",
-                              "typedef": "inet:ipv4-prefix",
-                              "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])/(([0-9])|([1-2][0-9])|(3[0-2]))"
+                              "kind": "ipv4-prefix",
+                              "typedef": "inet:ipv4-prefix"
                             },
                             {
-                              "kind": "string",
-                              "typedef": "inet:ipv6-prefix",
-                              "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(/.+)"
+                              "kind": "ipv6-prefix",
+                              "typedef": "inet:ipv6-prefix"
                             }
                           ]
                         }
@@ -15997,9 +15935,8 @@
                       "ext:sort": "1"
                     },
                     "type": {
-                      "kind": "string",
-                      "typedef": "isis:net",
-                      "pattern": "[a-fA-F0-9]{2}(\\.[a-fA-F0-9]{4}){3,9}\\.[a-fA-F0-9]{2}"
+                      "kind": "nsap-address",
+                      "typedef": "isis:net"
                     }
                   },
                   {
@@ -16044,9 +15981,8 @@
                       "ext:help": "Traffic-engineering stable Router ID"
                     },
                     "type": {
-                      "kind": "string",
-                      "typedef": "inet:ipv4-address",
-                      "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])(%[\\p{N}\\p{L}]+)?"
+                      "kind": "ipv4-address",
+                      "typedef": "inet:ipv4-address"
                     }
                   },
                   {
@@ -16490,14 +16426,12 @@
                               "typedef": "inet:ip-prefix",
                               "union": [
                                 {
-                                  "kind": "string",
-                                  "typedef": "inet:ipv4-prefix",
-                                  "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])/(([0-9])|([1-2][0-9])|(3[0-2]))"
+                                  "kind": "ipv4-prefix",
+                                  "typedef": "inet:ipv4-prefix"
                                 },
                                 {
-                                  "kind": "string",
-                                  "typedef": "inet:ipv6-prefix",
-                                  "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(/.+)"
+                                  "kind": "ipv6-prefix",
+                                  "typedef": "inet:ipv6-prefix"
                                 }
                               ]
                             }
@@ -17191,9 +17125,8 @@
                           "ext:help": "Advertised BSR address (one of this router's addresses)"
                         },
                         "type": {
-                          "kind": "string",
-                          "typedef": "inet:ipv4-address",
-                          "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])(%[\\p{N}\\p{L}]+)?"
+                          "kind": "ipv4-address",
+                          "typedef": "inet:ipv4-address"
                         }
                       },
                       {
@@ -17225,9 +17158,8 @@
                           "ext:help": "Advertised RP address (one of this router's addresses)"
                         },
                         "type": {
-                          "kind": "string",
-                          "typedef": "inet:ipv4-address",
-                          "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])(%[\\p{N}\\p{L}]+)?"
+                          "kind": "ipv4-address",
+                          "typedef": "inet:ipv4-address"
                         }
                       },
                       {
@@ -17238,9 +17170,8 @@
                           "ext:help": "Group prefix this RP serves"
                         },
                         "type": {
-                          "kind": "string",
-                          "typedef": "inet:ipv4-prefix",
-                          "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])/(([0-9])|([1-2][0-9])|(3[0-2]))"
+                          "kind": "ipv4-prefix",
+                          "typedef": "inet:ipv4-prefix"
                         }
                       },
                       {
@@ -17285,9 +17216,8 @@
                           "ext:help": "RP address"
                         },
                         "type": {
-                          "kind": "string",
-                          "typedef": "inet:ipv4-address",
-                          "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])(%[\\p{N}\\p{L}]+)?"
+                          "kind": "ipv4-address",
+                          "typedef": "inet:ipv4-address"
                         }
                       },
                       {
@@ -17298,9 +17228,8 @@
                           "ext:help": "Multicast group prefix served by this RP"
                         },
                         "type": {
-                          "kind": "string",
-                          "typedef": "inet:ipv4-prefix",
-                          "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])/(([0-9])|([1-2][0-9])|(3[0-2]))"
+                          "kind": "ipv4-prefix",
+                          "typedef": "inet:ipv4-prefix"
                         }
                       }
                     ]
@@ -17342,9 +17271,8 @@
                               "ext:help": "RP address"
                             },
                             "type": {
-                              "kind": "string",
-                              "typedef": "inet:ipv6-address",
-                              "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(%.+)?"
+                              "kind": "ipv6-address",
+                              "typedef": "inet:ipv6-address"
                             }
                           },
                           {
@@ -17355,9 +17283,8 @@
                               "ext:help": "Multicast group prefix served by this RP"
                             },
                             "type": {
-                              "kind": "string",
-                              "typedef": "inet:ipv6-prefix",
-                              "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(/.+)"
+                              "kind": "ipv6-prefix",
+                              "typedef": "inet:ipv6-prefix"
                             }
                           }
                         ]
@@ -17388,9 +17315,8 @@
                               "ext:help": "Advertised BSR address (one of this router's addresses)"
                             },
                             "type": {
-                              "kind": "string",
-                              "typedef": "inet:ipv6-address",
-                              "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(%.+)?"
+                              "kind": "ipv6-address",
+                              "typedef": "inet:ipv6-address"
                             }
                           },
                           {
@@ -17422,9 +17348,8 @@
                               "ext:help": "Advertised RP address (one of this router's addresses)"
                             },
                             "type": {
-                              "kind": "string",
-                              "typedef": "inet:ipv6-address",
-                              "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(%.+)?"
+                              "kind": "ipv6-address",
+                              "typedef": "inet:ipv6-address"
                             }
                           },
                           {
@@ -17435,9 +17360,8 @@
                               "ext:help": "Group prefix this RP serves"
                             },
                             "type": {
-                              "kind": "string",
-                              "typedef": "inet:ipv6-prefix",
-                              "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(/.+)"
+                              "kind": "ipv6-prefix",
+                              "typedef": "inet:ipv6-prefix"
                             }
                           },
                           {
@@ -17843,9 +17767,8 @@
                               "ext:help": "RP address"
                             },
                             "type": {
-                              "kind": "string",
-                              "typedef": "inet:ipv4-address",
-                              "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])(%[\\p{N}\\p{L}]+)?"
+                              "kind": "ipv4-address",
+                              "typedef": "inet:ipv4-address"
                             }
                           },
                           {
@@ -17856,9 +17779,8 @@
                               "ext:help": "Multicast group prefix served by this RP"
                             },
                             "type": {
-                              "kind": "string",
-                              "typedef": "inet:ipv4-prefix",
-                              "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])/(([0-9])|([1-2][0-9])|(3[0-2]))"
+                              "kind": "ipv4-prefix",
+                              "typedef": "inet:ipv4-prefix"
                             }
                           }
                         ]
@@ -17900,9 +17822,8 @@
                                   "ext:help": "RP address"
                                 },
                                 "type": {
-                                  "kind": "string",
-                                  "typedef": "inet:ipv6-address",
-                                  "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(%.+)?"
+                                  "kind": "ipv6-address",
+                                  "typedef": "inet:ipv6-address"
                                 }
                               },
                               {
@@ -17913,9 +17834,8 @@
                                   "ext:help": "Multicast group prefix served by this RP"
                                 },
                                 "type": {
-                                  "kind": "string",
-                                  "typedef": "inet:ipv6-prefix",
-                                  "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(/.+)"
+                                  "kind": "ipv6-prefix",
+                                  "typedef": "inet:ipv6-prefix"
                                 }
                               }
                             ]
@@ -18479,14 +18399,12 @@
                               "kind": "union",
                               "union": [
                                 {
-                                  "kind": "string",
-                                  "typedef": "inet:ipv4-address",
-                                  "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])(%[\\p{N}\\p{L}]+)?"
+                                  "kind": "ipv4-address",
+                                  "typedef": "inet:ipv4-address"
                                 },
                                 {
-                                  "kind": "string",
-                                  "typedef": "inet:ipv6-address",
-                                  "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(%.+)?"
+                                  "kind": "ipv6-address",
+                                  "typedef": "inet:ipv6-address"
                                 },
                                 {
                                   "kind": "enumeration",
@@ -18573,9 +18491,8 @@
                               "ext:help": "SRv6 segment list"
                             },
                             "type": {
-                              "kind": "string",
-                              "typedef": "inet:ipv6-address",
-                              "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(%.+)?"
+                              "kind": "ipv6-address",
+                              "typedef": "inet:ipv6-address"
                             }
                           }
                         ]
@@ -18588,9 +18505,8 @@
                           "ext:help": "IPv4 destination prefix"
                         },
                         "type": {
-                          "kind": "string",
-                          "typedef": "inet:ipv4-prefix",
-                          "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])/(([0-9])|([1-2][0-9])|(3[0-2]))"
+                          "kind": "ipv4-prefix",
+                          "typedef": "inet:ipv4-prefix"
                         }
                       },
                       {
@@ -18648,9 +18564,8 @@
                               "kind": "union",
                               "union": [
                                 {
-                                  "kind": "string",
-                                  "typedef": "inet:ipv4-address",
-                                  "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])(%[\\p{N}\\p{L}]+)?"
+                                  "kind": "ipv4-address",
+                                  "typedef": "inet:ipv4-address"
                                 },
                                 {
                                   "kind": "enumeration",
@@ -18719,9 +18634,8 @@
                           "ext:help": "ARP neighbor address"
                         },
                         "type": {
-                          "kind": "string",
-                          "typedef": "inet:ipv4-address",
-                          "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])(%[\\p{N}\\p{L}]+)?"
+                          "kind": "ipv4-address",
+                          "typedef": "inet:ipv4-address"
                         }
                       },
                       {
@@ -18732,9 +18646,8 @@
                           "ext:help": "MAC address"
                         },
                         "type": {
-                          "kind": "string",
-                          "typedef": "yang:mac-address",
-                          "pattern": "[0-9a-fA-F]{2}(:[0-9a-fA-F]{2}){5}"
+                          "kind": "mac-address",
+                          "typedef": "yang:mac-address"
                         }
                       }
                     ]
@@ -18758,9 +18671,8 @@
                           "ext:help": "IPv4 destination prefix"
                         },
                         "type": {
-                          "kind": "string",
-                          "typedef": "inet:ipv4-prefix",
-                          "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])/(([0-9])|([1-2][0-9])|(3[0-2]))"
+                          "kind": "ipv4-prefix",
+                          "typedef": "inet:ipv4-prefix"
                         }
                       },
                       {
@@ -18911,9 +18823,8 @@
                           "ext:help": "IPv6 neighbor address"
                         },
                         "type": {
-                          "kind": "string",
-                          "typedef": "inet:ipv6-address",
-                          "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(%.+)?"
+                          "kind": "ipv6-address",
+                          "typedef": "inet:ipv6-address"
                         }
                       },
                       {
@@ -18924,9 +18835,8 @@
                           "ext:help": "MAC address"
                         },
                         "type": {
-                          "kind": "string",
-                          "typedef": "yang:mac-address",
-                          "pattern": "[0-9a-fA-F]{2}(:[0-9a-fA-F]{2}){5}"
+                          "kind": "mac-address",
+                          "typedef": "yang:mac-address"
                         }
                       }
                     ]
@@ -18951,9 +18861,8 @@
                           "ext:help": "IPv6 destination prefix"
                         },
                         "type": {
-                          "kind": "string",
-                          "typedef": "inet:ipv6-prefix",
-                          "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(/.+)"
+                          "kind": "ipv6-prefix",
+                          "typedef": "inet:ipv6-prefix"
                         }
                       },
                       {
@@ -19034,9 +18943,8 @@
                           "ext:help": "IPv6 cross-connect nexthop (End.DX6)"
                         },
                         "type": {
-                          "kind": "string",
-                          "typedef": "inet:ipv6-address",
-                          "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(%.+)?"
+                          "kind": "ipv6-address",
+                          "typedef": "inet:ipv6-address"
                         }
                       },
                       {
@@ -19047,9 +18955,8 @@
                           "ext:help": "IPv4 cross-connect nexthop (End.DX4)"
                         },
                         "type": {
-                          "kind": "string",
-                          "typedef": "inet:ipv4-address",
-                          "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])(%[\\p{N}\\p{L}]+)?"
+                          "kind": "ipv4-address",
+                          "typedef": "inet:ipv4-address"
                         }
                       },
                       {
@@ -19085,9 +18992,8 @@
                               "kind": "union",
                               "union": [
                                 {
-                                  "kind": "string",
-                                  "typedef": "inet:ipv6-address",
-                                  "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(%.+)?"
+                                  "kind": "ipv6-address",
+                                  "typedef": "inet:ipv6-address"
                                 },
                                 {
                                   "kind": "enumeration",
@@ -19144,9 +19050,8 @@
                           "ext:help": "SRv6 segment list"
                         },
                         "type": {
-                          "kind": "string",
-                          "typedef": "inet:ipv6-address",
-                          "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(%.+)?"
+                          "kind": "ipv6-address",
+                          "typedef": "inet:ipv6-address"
                         }
                       }
                     ]
@@ -19216,14 +19121,12 @@
                                   "kind": "union",
                                   "union": [
                                     {
-                                      "kind": "string",
-                                      "typedef": "inet:ipv4-address",
-                                      "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])(%[\\p{N}\\p{L}]+)?"
+                                      "kind": "ipv4-address",
+                                      "typedef": "inet:ipv4-address"
                                     },
                                     {
-                                      "kind": "string",
-                                      "typedef": "inet:ipv6-address",
-                                      "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(%.+)?"
+                                      "kind": "ipv6-address",
+                                      "typedef": "inet:ipv6-address"
                                     },
                                     {
                                       "kind": "enumeration",
@@ -19310,9 +19213,8 @@
                                   "ext:help": "SRv6 segment list"
                                 },
                                 "type": {
-                                  "kind": "string",
-                                  "typedef": "inet:ipv6-address",
-                                  "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(%.+)?"
+                                  "kind": "ipv6-address",
+                                  "typedef": "inet:ipv6-address"
                                 }
                               }
                             ]
@@ -19325,9 +19227,8 @@
                               "ext:help": "IPv4 destination prefix"
                             },
                             "type": {
-                              "kind": "string",
-                              "typedef": "inet:ipv4-prefix",
-                              "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])/(([0-9])|([1-2][0-9])|(3[0-2]))"
+                              "kind": "ipv4-prefix",
+                              "typedef": "inet:ipv4-prefix"
                             }
                           },
                           {
@@ -19385,9 +19286,8 @@
                                   "kind": "union",
                                   "union": [
                                     {
-                                      "kind": "string",
-                                      "typedef": "inet:ipv4-address",
-                                      "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])(%[\\p{N}\\p{L}]+)?"
+                                      "kind": "ipv4-address",
+                                      "typedef": "inet:ipv4-address"
                                     },
                                     {
                                       "kind": "enumeration",
@@ -19456,9 +19356,8 @@
                               "ext:help": "ARP neighbor address"
                             },
                             "type": {
-                              "kind": "string",
-                              "typedef": "inet:ipv4-address",
-                              "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])(%[\\p{N}\\p{L}]+)?"
+                              "kind": "ipv4-address",
+                              "typedef": "inet:ipv4-address"
                             }
                           },
                           {
@@ -19469,9 +19368,8 @@
                               "ext:help": "MAC address"
                             },
                             "type": {
-                              "kind": "string",
-                              "typedef": "yang:mac-address",
-                              "pattern": "[0-9a-fA-F]{2}(:[0-9a-fA-F]{2}){5}"
+                              "kind": "mac-address",
+                              "typedef": "yang:mac-address"
                             }
                           }
                         ]
@@ -19495,9 +19393,8 @@
                               "ext:help": "IPv4 destination prefix"
                             },
                             "type": {
-                              "kind": "string",
-                              "typedef": "inet:ipv4-prefix",
-                              "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])/(([0-9])|([1-2][0-9])|(3[0-2]))"
+                              "kind": "ipv4-prefix",
+                              "typedef": "inet:ipv4-prefix"
                             }
                           },
                           {
@@ -19648,9 +19545,8 @@
                               "ext:help": "IPv6 neighbor address"
                             },
                             "type": {
-                              "kind": "string",
-                              "typedef": "inet:ipv6-address",
-                              "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(%.+)?"
+                              "kind": "ipv6-address",
+                              "typedef": "inet:ipv6-address"
                             }
                           },
                           {
@@ -19661,9 +19557,8 @@
                               "ext:help": "MAC address"
                             },
                             "type": {
-                              "kind": "string",
-                              "typedef": "yang:mac-address",
-                              "pattern": "[0-9a-fA-F]{2}(:[0-9a-fA-F]{2}){5}"
+                              "kind": "mac-address",
+                              "typedef": "yang:mac-address"
                             }
                           }
                         ]
@@ -19688,9 +19583,8 @@
                               "ext:help": "IPv6 destination prefix"
                             },
                             "type": {
-                              "kind": "string",
-                              "typedef": "inet:ipv6-prefix",
-                              "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(/.+)"
+                              "kind": "ipv6-prefix",
+                              "typedef": "inet:ipv6-prefix"
                             }
                           },
                           {
@@ -19771,9 +19665,8 @@
                               "ext:help": "IPv6 cross-connect nexthop (End.DX6)"
                             },
                             "type": {
-                              "kind": "string",
-                              "typedef": "inet:ipv6-address",
-                              "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(%.+)?"
+                              "kind": "ipv6-address",
+                              "typedef": "inet:ipv6-address"
                             }
                           },
                           {
@@ -19784,9 +19677,8 @@
                               "ext:help": "IPv4 cross-connect nexthop (End.DX4)"
                             },
                             "type": {
-                              "kind": "string",
-                              "typedef": "inet:ipv4-address",
-                              "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])(%[\\p{N}\\p{L}]+)?"
+                              "kind": "ipv4-address",
+                              "typedef": "inet:ipv4-address"
                             }
                           },
                           {
@@ -19822,9 +19714,8 @@
                                   "kind": "union",
                                   "union": [
                                     {
-                                      "kind": "string",
-                                      "typedef": "inet:ipv6-address",
-                                      "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(%.+)?"
+                                      "kind": "ipv6-address",
+                                      "typedef": "inet:ipv6-address"
                                     },
                                     {
                                       "kind": "enumeration",
@@ -19881,9 +19772,8 @@
                               "ext:help": "SRv6 segment list"
                             },
                             "type": {
-                              "kind": "string",
-                              "typedef": "inet:ipv6-address",
-                              "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(%.+)?"
+                              "kind": "ipv6-address",
+                              "typedef": "inet:ipv6-address"
                             }
                           }
                         ]
@@ -20033,9 +19923,8 @@
                   "ext:help": "IPv6 prefix for SID allocation"
                 },
                 "type": {
-                  "kind": "string",
-                  "typedef": "inet:ipv6-prefix",
-                  "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(/.+)"
+                  "kind": "ipv6-prefix",
+                  "typedef": "inet:ipv6-prefix"
                 }
               },
               {
@@ -20112,9 +20001,8 @@
                   "ext:help": "Local End.Replicate SID"
                 },
                 "type": {
-                  "kind": "string",
-                  "typedef": "inet:ipv6-address",
-                  "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(%.+)?"
+                  "kind": "ipv6-address",
+                  "typedef": "inet:ipv6-address"
                 }
               },
               {
@@ -20147,9 +20035,8 @@
                       "ext:help": "Downstream Replication-SID"
                     },
                     "type": {
-                      "kind": "string",
-                      "typedef": "inet:ipv6-address",
-                      "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(%.+)?"
+                      "kind": "ipv6-address",
+                      "typedef": "inet:ipv6-address"
                     }
                   },
                   {
@@ -20304,14 +20191,12 @@
                   "typedef": "inet:ip-address",
                   "union": [
                     {
-                      "kind": "string",
-                      "typedef": "inet:ipv4-address",
-                      "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])(%[\\p{N}\\p{L}]+)?"
+                      "kind": "ipv4-address",
+                      "typedef": "inet:ipv4-address"
                     },
                     {
-                      "kind": "string",
-                      "typedef": "inet:ipv6-address",
-                      "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(%.+)?"
+                      "kind": "ipv6-address",
+                      "typedef": "inet:ipv6-address"
                     }
                   ]
                 }
@@ -20358,14 +20243,12 @@
                   "typedef": "inet:ip-address",
                   "union": [
                     {
-                      "kind": "string",
-                      "typedef": "inet:ipv4-address",
-                      "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])(%[\\p{N}\\p{L}]+)?"
+                      "kind": "ipv4-address",
+                      "typedef": "inet:ipv4-address"
                     },
                     {
-                      "kind": "string",
-                      "typedef": "inet:ipv6-address",
-                      "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(%.+)?"
+                      "kind": "ipv6-address",
+                      "typedef": "inet:ipv6-address"
                     }
                   ]
                 }
@@ -20445,14 +20328,12 @@
                   "kind": "union",
                   "union": [
                     {
-                      "kind": "string",
-                      "typedef": "inet:ipv4-prefix",
-                      "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])/(([0-9])|([1-2][0-9])|(3[0-2]))"
+                      "kind": "ipv4-prefix",
+                      "typedef": "inet:ipv4-prefix"
                     },
                     {
-                      "kind": "string",
-                      "typedef": "inet:ipv6-prefix",
-                      "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(/.+)"
+                      "kind": "ipv6-prefix",
+                      "typedef": "inet:ipv6-prefix"
                     }
                   ]
                 }
@@ -20633,14 +20514,12 @@
               "kind": "union",
               "union": [
                 {
-                  "kind": "string",
-                  "typedef": "inet:ipv4-address",
-                  "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])(%[\\p{N}\\p{L}]+)?"
+                  "kind": "ipv4-address",
+                  "typedef": "inet:ipv4-address"
                 },
                 {
-                  "kind": "string",
-                  "typedef": "inet:ipv6-address",
-                  "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(%.+)?"
+                  "kind": "ipv6-address",
+                  "typedef": "inet:ipv6-address"
                 }
               ]
             }
@@ -20720,9 +20599,8 @@
               "ext:help": "Router-MAC for this L3VNI (EVPN IRB inner rewrite)"
             },
             "type": {
-              "kind": "string",
-              "typedef": "yang:mac-address",
-              "pattern": "[0-9a-fA-F]{2}(:[0-9a-fA-F]{2}){5}"
+              "kind": "mac-address",
+              "typedef": "yang:mac-address"
             }
           }
         ]
@@ -20973,14 +20851,12 @@
                   "kind": "union",
                   "union": [
                     {
-                      "kind": "string",
-                      "typedef": "inet:ipv4-prefix",
-                      "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])/(([0-9])|([1-2][0-9])|(3[0-2]))"
+                      "kind": "ipv4-prefix",
+                      "typedef": "inet:ipv4-prefix"
                     },
                     {
-                      "kind": "string",
-                      "typedef": "inet:ipv6-prefix",
-                      "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(/.+)"
+                      "kind": "ipv6-prefix",
+                      "typedef": "inet:ipv6-prefix"
                     }
                   ]
                 }
@@ -21189,14 +21065,12 @@
                       "kind": "union",
                       "union": [
                         {
-                          "kind": "string",
-                          "typedef": "inet:ipv4-address",
-                          "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])(%[\\p{N}\\p{L}]+)?"
+                          "kind": "ipv4-address",
+                          "typedef": "inet:ipv4-address"
                         },
                         {
-                          "kind": "string",
-                          "typedef": "inet:ipv4-prefix",
-                          "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])/(([0-9])|([1-2][0-9])|(3[0-2]))"
+                          "kind": "ipv4-prefix",
+                          "typedef": "inet:ipv4-prefix"
                         }
                       ]
                     }
@@ -21226,9 +21100,8 @@
                       "kind": "union",
                       "union": [
                         {
-                          "kind": "string",
-                          "typedef": "inet:ipv4-prefix",
-                          "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])/(([0-9])|([1-2][0-9])|(3[0-2]))"
+                          "kind": "ipv4-prefix",
+                          "typedef": "inet:ipv4-prefix"
                         },
                         {
                           "kind": "enumeration",
@@ -21489,9 +21362,8 @@
                       "kind": "union",
                       "union": [
                         {
-                          "kind": "string",
-                          "typedef": "inet:ipv6-prefix",
-                          "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(/.+)"
+                          "kind": "ipv6-prefix",
+                          "typedef": "inet:ipv6-prefix"
                         },
                         {
                           "kind": "enumeration",
@@ -21756,9 +21628,8 @@
               "ext:help": "Router identifier for this VRF"
             },
             "type": {
-              "kind": "string",
-              "typedef": "inet:ipv4-address",
-              "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])(%[\\p{N}\\p{L}]+)?"
+              "kind": "ipv4-address",
+              "typedef": "inet:ipv4-address"
             }
           },
           {
@@ -22180,14 +22051,12 @@
                       "kind": "union",
                       "union": [
                         {
-                          "kind": "string",
-                          "typedef": "inet:ipv4-address",
-                          "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])(%[\\p{N}\\p{L}]+)?"
+                          "kind": "ipv4-address",
+                          "typedef": "inet:ipv4-address"
                         },
                         {
-                          "kind": "string",
-                          "typedef": "inet:ipv6-address",
-                          "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(%.+)?"
+                          "kind": "ipv6-address",
+                          "typedef": "inet:ipv6-address"
                         }
                       ]
                     }
@@ -22392,14 +22261,12 @@
                           "kind": "union",
                           "union": [
                             {
-                              "kind": "string",
-                              "typedef": "inet:ipv4-address",
-                              "pattern": "(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])(%[\\p{N}\\p{L}]+)?"
+                              "kind": "ipv4-address",
+                              "typedef": "inet:ipv4-address"
                             },
                             {
-                              "kind": "string",
-                              "typedef": "inet:ipv6-address",
-                              "pattern": "(([^:]+:){6}(([^:]+:[^:]+)|(.*\\..*)))|((([^:]+:)*[^:]+)?::(([^:]+:)*[^:]+)?)(%.+)?"
+                              "kind": "ipv6-address",
+                              "typedef": "inet:ipv6-address"
                             }
                           ]
                         }

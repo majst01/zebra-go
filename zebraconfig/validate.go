@@ -83,6 +83,15 @@ func (v *validator) mandatory(path string, set bool) {
 	}
 }
 
+func (v *validator) count(path string, n int, min, max uint64) {
+	if uint64(n) < min {
+		v.add(path, "has %d entries, at least %d needed", n, min)
+	}
+	if max > 0 && uint64(n) > max {
+		v.add(path, "has %d entries, at most %d allowed", n, max)
+	}
+}
+
 func (v *validator) unique(path string, keys []string) {
 	seen := make(map[string]bool, len(keys))
 	for i, k := range keys {

@@ -2361,6 +2361,7 @@ func (x *RouterBGPNeighbor) validate(v *validator, p string) {
 		}
 		v.unique(join(p, "local-as"), keys)
 	}
+	v.count(join(p, "local-as"), len(x.LocalAS), 0, 1)
 	v.leaf(join(p, "neighbor-group"), x.NeighborGroup, spec0)
 	{
 		keys := make([]string, len(x.OtcLocalRole))
@@ -2370,6 +2371,7 @@ func (x *RouterBGPNeighbor) validate(v *validator, p string) {
 		}
 		v.unique(join(p, "otc-local-role"), keys)
 	}
+	v.count(join(p, "otc-local-role"), len(x.OtcLocalRole), 0, 1)
 	v.leaf(join(p, "password"), x.Password, spec50)
 	x.PicRetention.validate(v, join(p, "pic-retention"))
 	x.RemovePrivateAS.validate(v, join(p, "remove-private-as"))
@@ -3219,6 +3221,7 @@ func (x *RouterBGPNeighborGroup) validate(v *validator, p string) {
 		}
 		v.unique(join(p, "otc-local-role"), keys)
 	}
+	v.count(join(p, "otc-local-role"), len(x.OtcLocalRole), 0, 1)
 	x.RouteServerClient.validate(v, join(p, "route-server-client"))
 	x.RPKI.validate(v, join(p, "rpki"))
 	x.TCPAo.validate(v, join(p, "tcp-ao"))
@@ -4196,6 +4199,7 @@ func (x *RouterBGPVRFNeighbor) validate(v *validator, p string) {
 		}
 		v.unique(join(p, "otc-local-role"), keys)
 	}
+	v.count(join(p, "otc-local-role"), len(x.OtcLocalRole), 0, 1)
 	{
 		keys := make([]string, len(x.AFISAFI))
 		for i := range x.AFISAFI {
@@ -14449,7 +14453,7 @@ var (
 	spec77  = &spec{kind: "enumeration", enums: []string{"direct", "interwork"}}
 	spec78  = &spec{kind: "string", typedef: "route-distinguisher", pattern: pattern(`(6553[0-5]|655[0-2][0-9]|65[0-4][0-9]{2}|6[0-4][0-9]{3}|[1-5][0-9]{4}|[1-9][0-9]{0,3}|0):(429496729[0-5]|42949672[0-8][0-9]|4294967[01][0-9]{2}|429496[0-6][0-9]{3}|42949[0-5][0-9]{4}|4294[0-8][0-9]{5}|429[0-3][0-9]{6}|42[0-8][0-9]{7}|4[01][0-9]{8}|[1-3][0-9]{9}|[1-9][0-9]{0,8}|0)|((25[0-5]|2[0-4][0-9]|1[0-9]{2}|[1-9]?[0-9])\.){3}(25[0-5]|2[0-4][0-9]|1[0-9]{2}|[1-9]?[0-9]):(6553[0-5]|655[0-2][0-9]|65[0-4][0-9]{2}|6[0-4][0-9]{3}|[1-5][0-9]{4}|[1-9][0-9]{0,3}|0)|(429496729[0-5]|42949672[0-8][0-9]|4294967[01][0-9]{2}|429496[0-6][0-9]{3}|42949[0-5][0-9]{4}|4294[0-8][0-9]{5}|429[0-3][0-9]{6}|42[0-8][0-9]{7}|4[01][0-9]{8}|[1-3][0-9]{9}|[1-9][0-9]{0,8}|0):(6553[0-5]|655[0-2][0-9]|65[0-4][0-9]{2}|6[0-4][0-9]{3}|[1-5][0-9]{4}|[1-9][0-9]{0,3}|0)`)}
 	spec79  = &spec{kind: "enumeration", enums: []string{"st1", "st2"}}
-	spec80  = &spec{kind: "string", typedef: "yang:mac-address", pattern: pattern(`[0-9a-fA-F]{2}(:[0-9a-fA-F]{2}){5}`)}
+	spec80  = &spec{kind: "mac-address", typedef: "yang:mac-address"}
 	spec81  = &spec{kind: "enumeration", enums: []string{"per-vrf", "per-route", "per-nexthop"}}
 	spec82  = &spec{kind: "enumeration", enums: []string{"mpls", "srv6", "vxlan"}}
 	spec83  = &spec{kind: "uint32", ranges: []interval{{"0", "16777214"}}}
@@ -14486,7 +14490,7 @@ var (
 	spec114 = &spec{kind: "enumeration", enums: []string{"srv6", "mpls"}}
 	spec115 = &spec{kind: "enumeration", enums: []string{"text", "md5", "hmac-sha-1", "hmac-sha-256", "hmac-sha-384", "hmac-sha-512"}}
 	spec116 = &spec{kind: "uint32", ranges: []interval{{"1", "600000"}}}
-	spec117 = &spec{kind: "string", typedef: "isis:net", pattern: pattern(`[a-fA-F0-9]{2}(\.[a-fA-F0-9]{4}){3,9}\.[a-fA-F0-9]{2}`)}
+	spec117 = &spec{kind: "nsap-address", typedef: "isis:net"}
 	spec118 = &spec{kind: "enumeration", enums: []string{"level-1", "level-1-2", "level-2-only"}}
 	spec119 = &spec{kind: "enumeration", enums: []string{"wide", "narrow", "transition", "narrow-transition", "wide-transition"}}
 	spec120 = &spec{kind: "enumeration", enums: []string{"ipv6-unicast"}}
