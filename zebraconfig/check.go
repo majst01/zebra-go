@@ -87,7 +87,7 @@ func CheckDocument(ctx context.Context, doc []byte, opts *CheckOptions) error {
 	cmd.Stdout, cmd.Stderr = &stdout, &stderr
 	runErr := cmd.Run()
 	var exit *exec.ExitError
-	if runErr != nil && !(errors.As(runErr, &exit) && exit.ExitCode() == 1) {
+	if runErr != nil && (!errors.As(runErr, &exit) || exit.ExitCode() != 1) {
 		msg := strings.TrimSpace(stderr.String())
 		if msg == "" {
 			return fmt.Errorf("zebra-rs --check-config: %w", runErr)

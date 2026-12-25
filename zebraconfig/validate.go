@@ -213,7 +213,7 @@ func checkAddr(a netip.Addr, kind string) string {
 	switch {
 	case strings.HasPrefix(kind, "ipv4") && !a.Is4():
 		return "not an IPv4 address"
-	case strings.HasPrefix(kind, "ipv6") && !(a.Is6() && !a.Is4In6()):
+	case strings.HasPrefix(kind, "ipv6") && (!a.Is6() || a.Is4In6()):
 		return "not an IPv6 address"
 	}
 	return ""
