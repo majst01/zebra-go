@@ -1,4 +1,4 @@
-module github.com/zebra-rs/zebra-go
+module github.com/majst01/zebra-go
 
 go 1.27
 

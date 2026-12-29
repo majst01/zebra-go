@@ -5,7 +5,7 @@ configuration: build a config from Go structs, check it, and write it as the
 YAML or JSON document `zebra-rs --config-file` reads.
 
 ```go
-import zc "github.com/zebra-rs/zebra-go/zebraconfig"
+import zc "github.com/majst01/zebra-go/zebraconfig"
 
 cfg := &zc.Config{
 	System: &zc.System{Hostname: "s"},
