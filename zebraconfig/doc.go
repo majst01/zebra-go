@@ -15,6 +15,7 @@
 //	if err := cfg.Validate(); err != nil { ... }   // schema constraints, in Go
 //	if err := cfg.Check(ctx, nil); err != nil { ... } // zebra-rs --check-config
 //	doc, _ := cfg.ToYAML()                         // zebra-rs --config-file input
+//	if err := cfg.Apply(ctx, nil); err != nil { ... } // vtyctl apply to a running zebra-rs
 //
 // Leaves map to Go types as follows:
 //   - number and boolean leaves are pointers, so that 0 and false can be

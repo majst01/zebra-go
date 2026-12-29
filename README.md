@@ -34,6 +34,10 @@ if err := cfg.Check(ctx, nil); err != nil { // zebra-rs --check-config
    log.Fatal(err)
 }
 doc, _ := cfg.ToYAML() // or ToJSON; FromYAML / FromJSON read them back
+
+if err := cfg.Apply(ctx, nil); err != nil { // vtyctl apply -f, on unix:zebra-rs/vty
+	log.Fatal(err)
+}
 ```
 
 ## Where the types come from
@@ -73,6 +77,19 @@ zebra-rs --dump-schema > schema/zebra-rs-schema.json
   blocks, E-Tree's data-plane requirement, …). Nothing is started; the
   binary reads its schema and exits. `CheckDocument` does the same for a
   document in any format zebra-rs reads.
+
+## Applying
+
+**`Apply(ctx, opts)`** makes the config the running configuration of a
+running zebra-rs, as `vtyctl apply -f` does: it streams the YAML document
+to the `vty.Apply` gRPC service, and zebra-rs replaces its configuration
+with it and commits it. Anything the config does not hold is deleted.
+`opts.Endpoint` takes the forms `vtyctl --host` does (`unix:NAME`,
+`unix:/PATH`, `tcp:HOST:PORT`, …) and defaults to the abstract socket
+`unix:zebra-rs/vty`, which is per network namespace. The caller needs the
+admin role on the VTY. A refused config is an `*ApplyError` carrying
+zebra-rs's reason. `ApplyDocument` sends a document in any format,
+`set`/`delete` lines included.
 
 `FromYAML` and `FromJSON` read a document strictly, as zebra-rs does: an
 unknown key is an error, with its line. They also accept zebra-rs's short
